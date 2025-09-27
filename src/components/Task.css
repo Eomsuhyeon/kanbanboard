@@ -1,0 +1,14 @@
+.task {
+  
+  background-color: white;
+  color: #000000;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  margin-bottom: 0.5rem;
+  cursor: grab;
+}
+
+
+.task p {
+  margin: 0;
+}
